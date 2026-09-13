@@ -28,21 +28,12 @@ maintain, and migrate over time.
 
 ## Introduction
 
-Nucleus Architecture is a lightweight approach to organizing declarative NixOS
-configurations using flakes.
-
-It is inspired by the dendritic pattern, while intentionally avoiding additional
-configuration frameworks such as
-[**hercules-ci/flake-parts**](https://github.com/hercules-ci/flake-parts),
-[**denful/den**](https://github.com/denful/den), or
-[**numtide/flake-utils**](https://github.com/numtide/flake-utils).
+Nucleus Architecture is a lightweight, abstraction-free and easy to debug
+configuration architecture inspired by the dendritic pattern for
+maintaining NixOS systems using some of the best practices encouraged by the ecosystem.
 
 Nucleus focuses on keeping configurations modular and understandable by
 separating reusable components from host-specific configuration.
-
-It is my approach to structuring personal NixOS systems using native NixOS
-concepts while maintaining a clear separation between shared configuration,
-reusable features, and individual machines.
 
 ## Goals
 
@@ -54,7 +45,7 @@ Nucleus aims to provide:
 - A reproducible installation and migration workflow.
 - A configuration layout that remains understandable over long periods of time.
 - A practical starting point for users who want to build and maintain their own
-  NixOS systems.
+  NixOS systems using the best NixOS practices.
 
 ## Scope
 
