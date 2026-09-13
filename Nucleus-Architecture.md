@@ -1,5 +1,17 @@
 # Nucleus Architecture
 
+Welcome to the Wiki of Nucleus Architecture.
+
+This project was started with the goal of making migrations to NixOS fearless.
+The idea is to make a NixOS configuration predictable, reproducible,and easy to
+understand, so that moving from one machine to another or rebuilding an existing
+machine from scratch does not feel like starting over.
+Nucleus provides a structured approach for organizing a personal NixOS configuration
+while keeping the system close to native NixOS concepts and avoiding unnecessary
+abstraction. The goal is not to hide NixOS behind another framework, but to
+provide a simple architecture that makes configuration easier to reason about,
+maintain, and migrate over time.
+
 <!--toc:start-->
 - [Nucleus Architecture](#nucleus-architecture)
   - [Introduction](#introduction)
@@ -13,19 +25,6 @@
       - [Configuration Modules as Features](#configuration-modules-as-features)
       - [Hosts and Per Machine Configuration](#hosts-and-per-machine-configuration)
 <!--toc:end-->
-
-Welcome to the Wiki of Nucleus Architecture.
-
-This project was started with the goal of making migrations to NixOS fearless.
-The idea is to make a NixOS configuration predictable, reproducible,and easy to
-understand, so that moving from one machine to another or rebuilding an existing
-machine from scratch does not feel like starting over.
-Nucleus provides a structured approach for organizing a personal NixOS configuration
-while keeping the system close to native NixOS concepts and avoiding unnecessary
-abstraction. The goal is not to hide NixOS behind another framework, but to
-provide a simple architecture that makes configuration easier to reason about,
-maintain, and migrate over time.
-
 ## Introduction
 
 Nucleus Architecture is a lightweight, abstraction-free and easy to debug
