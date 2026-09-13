@@ -12,19 +12,6 @@ abstraction. The goal is not to hide NixOS behind another framework, but to
 provide a simple architecture that makes configuration easier to reason about,
 maintain, and migrate over time.
 
-<!--toc:start-->
-- [Nucleus Architecture](#nucleus-architecture)
-  - [Introduction](#introduction)
-  - [Goals](#goals)
-  - [Scope](#scope)
-  - [Host Management Model](#host-management-model)
-  - [Non-goals](#non-goals)
-  - [Tech Stack](#tech-stack)
-    - [Core Concepts](#core-concepts)
-      - [Common Configuration](#common-configuration)
-      - [Configuration Modules as Features](#configuration-modules-as-features)
-      - [Hosts and Per Machine Configuration](#hosts-and-per-machine-configuration)
-<!--toc:end-->
 ## Introduction
 
 Nucleus Architecture is a lightweight, abstraction-free and easy to debug
