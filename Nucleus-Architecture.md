@@ -131,3 +131,7 @@ Examples:
 - hardware configuration
 - kernel modules
 - drivers
+
+## Recommended Pages
+>
+> 1. [**Working Model of Nucleus Architecture**](https://github.com/muhammadtalha-quant/nuclues/wiki/Working-Model)
