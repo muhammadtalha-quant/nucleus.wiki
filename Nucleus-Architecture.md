@@ -68,10 +68,10 @@ When adding a new host:
 3. Move host-specific configuration into the corresponding host directory.
 4. Import and maintain the configuration for that host independently.
 
-Nucleus aims to be a centralized fleet management system where every
-machine is controlled from a single configuration repository. However, it does
-not aim to be a centralized fleet management system at infrastructure level for
-thousands of machines.
+Nucleus enables you to manage all your personal machines from a single
+configuration repository, where each machine runs one active host configuration.
+It is not designed for infrastructure-level fleet management at scale
+for thousands of machines.
 
 ## Non-goals
 
