@@ -132,8 +132,7 @@ Examples:
 - kernel modules
 - drivers
 
-## Recommended Pages
-
-The following pages are recommended if you want to know more about **Nucleus Architecture**.
+## Must Read
 
 1. [**Working Model of Nucleus Architecture**](https://github.com/muhammadtalha-quant/nucleus/wiki/Working-Model)
+2. [**Getting Started with Nucleus Architecture**](https://github.com/muhammadtalha-quant/nucleus/wiki/Getting-Started)
