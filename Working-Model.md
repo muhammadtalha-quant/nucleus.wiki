@@ -2,7 +2,12 @@
 
 This page explains the data flow and working model of Nucleus Architecture using the minimal template as the reference implementation. Since both the GNOME and KDE templates are built on top of the minimal template, the core data flow model remains consistent across all templates.
 
-## Data Flow Architecture For Minimal Starter
+## Data Flow Diagram For Nucleus Architecture
+
+> [!NOTE]
+> The following diagram explains the data flow of minimal starter, it is
+> fundamental to explain as all of the included starters are
+> built on top of minimal starter.
 
 ```mermaid
 graph TD
@@ -155,5 +160,3 @@ Nucleus uses **import-tree** for recursive module imports, which:
 4. **Maintainability** - Clear hierarchy makes debugging straightforward
 5. **Scalability** - Can support multiple machines without exponential complexity
 6. **Declarativity** - Entire system is described in Nix code, no imperative steps
-
-Since KDE and GNOME templates follow this same pattern with additional feature modules, the working model remains consistent across all templates.
