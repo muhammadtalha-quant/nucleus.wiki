@@ -12,6 +12,8 @@ Choose your starting point based on your needs:
 
 - **Need to understand how it works?** Read [Working Model](2.Working-Model) to learn the architecture, data flow, and how Nucleus organizes your configuration.
 
+- **Want to expand your setup?** See [Extending Your Configuration](4.Extending-Your-Configuration) to learn how to add more hosts, users, and custom features.
+
 ## Quick Reference
 
 - **Scope:** Personal NixOS configurations for 1-10 individual machines
