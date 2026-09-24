@@ -17,4 +17,4 @@
 - [GitHub Repository](https://github.com/muhammadtalha-quant/nucleus)
 - [Discussions](https://github.com/muhammadtalha-quant/nucleus/discussions)
 - [Issues](https://github.com/muhammadtalha-quant/nucleus/issues)
-- [Reference Dotfiles](https://github.com/muhammadtalha-quant/nucleonix)
+- [Nucleus in Action](https://github.com/muhammadtalha-quant/nucleonix)
